@@ -1,0 +1,234 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  :root.dark {
+    color-scheme: dark;
+  }
+}
+
+@theme {
+  /* Light Mode Colors */
+  --color-primary: #000e24;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #00234b;
+  --color-on-primary-container: #718bb9;
+  --color-inverse-primary: #adc7f8;
+  --color-secondary: #0054cd;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #316ee9;
+  --color-on-secondary-container: #fefcff;
+  --color-tertiary: #000f16;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #002732;
+  --color-on-tertiary-container: #0097b8;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --color-background: #f8f9fa;
+  --color-on-background: #191c1d;
+  
+  --color-surface: #f8f9fa;
+  --color-on-surface: #191c1d;
+  --color-surface-variant: #e1e3e4;
+  --color-on-surface-variant: #43474e;
+  --color-outline: #74777f;
+  --color-outline-variant: #c4c6d0;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f5;
+  --color-surface-container: #edeeef;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  --color-surface-dim: #d9dadb;
+  --color-surface-bright: #f8f9fa;
+  --color-inverse-surface: #2e3132;
+  --color-inverse-on-surface: #f0f1f2;
+  
+  --color-primary-fixed: #d6e3ff;
+  --color-primary-fixed-dim: #adc7f8;
+  --color-on-primary-fixed: #001b3d;
+  --color-on-primary-fixed-variant: #2c4771;
+  --color-secondary-fixed: #dae2ff;
+  --color-secondary-fixed-dim: #b2c5ff;
+  --color-on-secondary-fixed: #001847;
+  --color-on-secondary-fixed-variant: #0040a1;
+  --color-tertiary-fixed: #b7eaff;
+  --color-tertiary-fixed-dim: #4cd6ff;
+  --color-on-tertiary-fixed: #001f28;
+  --color-on-tertiary-fixed-variant: #004e60;
+
+  /* Dark Mode Colors */
+  --color-dark-primary: #adc7f8;
+  --color-dark-on-primary: #001b3d;
+  --color-dark-primary-container: #2c4771;
+  --color-dark-on-primary-container: #d6e3ff;
+  --color-dark-secondary: #b2c5ff;
+  --color-dark-on-secondary: #001847;
+  --color-dark-secondary-container: #0040a1;
+  --color-dark-on-secondary-container: #dae2ff;
+  --color-dark-tertiary: #4cd6ff;
+  --color-dark-on-tertiary: #001f28;
+  --color-dark-tertiary-container: #004e60;
+  --color-dark-on-tertiary-container: #b7eaff;
+  --color-dark-error: #ffb4ab;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000a;
+  --color-dark-on-error-container: #ffdad6;
+  
+  --color-dark-background: #0f1117;
+  --color-dark-on-background: #e8eaed;
+  
+  --color-dark-surface: #0f1117;
+  --color-dark-on-surface: #e8eaed;
+  --color-dark-surface-variant: #48474e;
+  --color-dark-on-surface-variant: #cac7d0;
+  --color-dark-outline: #95929c;
+  --color-dark-outline-variant: #48474e;
+  
+  --color-dark-surface-container-lowest: #0a0a0f;
+  --color-dark-surface-container-low: #16171d;
+  --color-dark-surface-container: #1a1b22;
+  --color-dark-surface-container-high: #25262d;
+  --color-dark-surface-container-highest: #2f3037;
+  --color-dark-surface-dim: #0f1117;
+  --color-dark-surface-bright: #55555d;
+  --color-dark-inverse-surface: #e8eaed;
+  --color-dark-inverse-on-surface: #191c1d;
+
+  --radius-DEFAULT: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-full: 9999px;
+
+  --spacing-margin-desktop: 48px;
+  --spacing-max-width: 1440px;
+  --spacing-gutter: 24px;
+  --spacing-base: 8px;
+  --spacing-margin-mobile: 16px;
+
+  --font-display-lg: 'Inter', sans-serif;
+  --font-headline-lg: 'Inter', sans-serif;
+  --font-headline-md: 'Inter', sans-serif;
+  --font-body-lg: 'Inter', sans-serif;
+  --font-body-md: 'Inter', sans-serif;
+  --font-body-sm: 'Inter', sans-serif;
+  --font-label-lg: 'Inter', sans-serif;
+  --font-label-md: 'Inter', sans-serif;
+  
+  --font-size-display-lg: 48px;
+  --font-size-headline-lg: 32px;
+  --font-size-headline-md: 24px;
+  --font-size-body-lg: 18px;
+  --font-size-body-md: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-label-lg: 14px;
+  --font-size-label-md: 12px;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+    color: #191c1d;
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .dark body {
+    background-color: #0f1117;
+    color: #f0f1f2;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1;
+  }
+  
+  .material-symbols-filled {
+    font-family: 'Material Symbols Outlined';
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 1;
+  }
+}
+
+.bento-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -12px rgba(0, 0, 0, 0.08);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f5;
+}
+.dark ::-webkit-scrollbar-track {
+  background: #1a1d27;
+}
+::-webkit-scrollbar-thumb {
+  background: #c4c6d0;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #74777f;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass-panel {
+  background: rgba(15, 17, 23, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Dropdown slide-in animation */
+@keyframes slide-in-from-top {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-from-top-2 {
+  animation: slide-in-from-top 0.15s ease-out both;
+}
+
+/* Fade in */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-in {
+  animation: fade-in-up 0.3s ease-out both;
+}
+
+/* Page content smooth transition */
+main > div {
+  animation: fade-in-up 0.25s ease-out both;
+}
