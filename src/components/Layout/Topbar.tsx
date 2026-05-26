@@ -9,7 +9,6 @@ const Topbar: React.FC = () => {
     setSearchQuery,
     theme,
     toggleTheme,
-    isSidebarOpen,
     toggleSidebar,
     notifications,
     dismissNotification,
